@@ -40,7 +40,7 @@ export default function UploadPage() {
     formData.append("image", file);
 
     try {
-      const res = await axios.post("http://localhost:5050/api/upload", formData, {
+      const res = await axios.post("https://imageb.onrender.com/api/upload", formData, {
         headers: { "Content-Type": "multipart/form-data" },
       });
 
